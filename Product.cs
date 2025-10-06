@@ -1,7 +1,7 @@
 public class Product
 {
     public string Name { get; set; }
-    public decimal Price { get; set; } // цена в рублях
+    public decimal Price { get; set; } 
     public int Quantity { get; set; }
 
     public Product() { }
