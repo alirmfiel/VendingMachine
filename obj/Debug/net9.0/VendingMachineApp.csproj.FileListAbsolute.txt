@@ -1,0 +1,14 @@
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.AssemblyInfoInputs.cache
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.AssemblyInfo.cs
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.csproj.CoreCompileInputs.cache
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/bin/Debug/net9.0/VendingMachineApp
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/bin/Debug/net9.0/VendingMachineApp.deps.json
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/bin/Debug/net9.0/VendingMachineApp.runtimeconfig.json
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/bin/Debug/net9.0/VendingMachineApp.dll
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/bin/Debug/net9.0/VendingMachineApp.pdb
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.dll
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/refint/VendingMachineApp.dll
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.pdb
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/VendingMachineApp.genruntimeconfig.cache
+/Users/alisaremneva/RiderProjects/VendingMachineApp/VendingMachineApp/obj/Debug/net9.0/ref/VendingMachineApp.dll

@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "\u0411\u0440\u0430\u0443\u043D\u0438",
+    "Price": 60.00,
+    "Quantity": 10
+  },
+  {
+    "Name": "\u0412\u043E\u0434\u0430",
+    "Price": 70.00,
+    "Quantity": 20
+  },
+  {
+    "Name": "\u0427\u0438\u043F\u0441\u044B Lays",
+    "Price": 75.00,
+    "Quantity": 7
+  },
+  {
+    "Name": "M\u0026M\u0027s",
+    "Price": 65.00,
+    "Quantity": 12
+  },
+  {
+    "Name": "Twix",
+    "Price": 90.00,
+    "Quantity": 5
+  },
+  {
+    "Name": "\u0421\u0443\u0445\u0430\u0440\u0438\u043A\u0438",
+    "Price": 65,
+    "Quantity": 8
+  }
+]
