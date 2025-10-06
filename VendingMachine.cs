@@ -68,7 +68,7 @@ public class VendingMachine
         }
         else
         {
-            Console.WriteLine($"Анлак. Недостаточно средств. Нужно: {product.Price:F2} руб.");
+            Console.WriteLine($"Недостаточно средств. Нужно: {product.Price:F2} руб.");
         }
     }
     
